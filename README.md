@@ -1,3 +1,4 @@
+
 # OS-Linux-commands-Shell-scripting
 Operating systems Lab exercise
 # Linux commands-Shell scripting
@@ -363,6 +364,7 @@ cat > file21
 ``` 
 sort file21
 ## OUTPUT
+<img width="546" height="73" alt="image" src="https://github.com/user-attachments/assets/5e435ec2-2d17-477f-8db6-9c678c47e89d" />
 
 
 cat > file22
@@ -377,12 +379,14 @@ cat > file22
 uniq file22
 ## OUTPUT
 
+<img width="572" height="157" alt="image" src="https://github.com/user-attachments/assets/4bcb8d84-0d56-434b-af66-7a9de2b9e407" />
 
 
 #Using tr command
 
 cat file23 | tr [:lower:] [:upper:]
  ## OUTPUT
+<img width="555" height="274" alt="image" src="https://github.com/user-attachments/assets/fc1e3f7e-af6a-489a-a4da-ad76d66c7f59" />
 
 cat < urllist.txt
 ```
@@ -400,16 +404,19 @@ www. mrcet.... com
 cat urllist.txt | tr -d ' '
  ## OUTPUT
 
+<img width="521" height="135" alt="image" src="https://github.com/user-attachments/assets/ce602d70-a67e-4c5b-b288-608735c88599" />
 
  
 cat urllist.txt | tr -d ' ' | tr -s '.'
 ## OUTPUT
+<img width="544" height="121" alt="image" src="https://github.com/user-attachments/assets/11a43597-5889-46ae-9357-c7a002c7695e" />
 
 
 
 #Backup commands
 tar -cvf backup.tar *
 ## OUTPUT
+<img width="798" height="568" alt="image" src="https://github.com/user-attachments/assets/64eea5e3-5d20-46e8-88d5-4dcc0037ee69" />
 
 
 mkdir backupdir
@@ -420,10 +427,12 @@ cd backupdir
  
 tar -tvf backup.tar
 ## OUTPUT
+<img width="793" height="605" alt="image" src="https://github.com/user-attachments/assets/92f14d45-83ed-48a5-b133-ae749a2e78b0" />
 
 
 tar -xvf backup.tar
 ## OUTPUT
+<img width="784" height="565" alt="image" src="https://github.com/user-attachments/assets/b7998f99-d7fe-4f3e-821b-65926a19be38" />
 
 gzip backup.tar
 
@@ -454,6 +463,7 @@ stop
 
 cat herecheck.txt
 ## OUTPUT
+<img width="419" height="125" alt="image" src="https://github.com/user-attachments/assets/b2543976-b7d0-4400-a1c1-5887022876a6" />
 
 
 cat < scriptest.sh 
@@ -496,19 +506,23 @@ chmod 777 scriptest.sh
  
 ls file1
 ## OUTPUT
+<img width="548" height="72" alt="image" src="https://github.com/user-attachments/assets/3378e603-935e-4eea-9ddb-56b4ba3ff46b" />
 
 echo $?
 ## OUTPUT 
 ./one
 bash: ./one: Permission denied
- 
+ <img width="423" height="76" alt="image" src="https://github.com/user-attachments/assets/9df1f6ac-fa78-41e1-b511-f0bddc16c21b" />
+
 echo $?
 ## OUTPUT 
- 
+ <img width="423" height="76" alt="image" src="https://github.com/user-attachments/assets/380547dd-4669-45c6-b96f-f650629f1641" />
+
 abcd
  
 echo $?
  ## OUTPUT
+<img width="423" height="76" alt="image" src="https://github.com/user-attachments/assets/2312ecef-96e7-4542-8427-1be9c724757e" />
 
 
  
@@ -541,6 +555,7 @@ echo "$val1 is less than $val2"
 fi
 ```
 ##OUTPUT
+<img width="404" height="296" alt="image" src="https://github.com/user-attachments/assets/12319ad2-0495-450e-8f48-fd57d1fd8c0e" />
 
 
 
@@ -575,6 +590,7 @@ fi
  ```
 ./psswdperm.sh
 ## OUTPUT
+<img width="462" height="71" alt="image" src="https://github.com/user-attachments/assets/08bca437-1679-4772-b49b-47629758ac0e" />
 
 # check if with file location
 cat>ifnested.sh 
@@ -622,6 +638,7 @@ fi
 ./ifnested.sh 
 ## OUTPUT
 
+<img width="539" height="502" alt="image" src="https://github.com/user-attachments/assets/7c6d6762-d273-4cc3-9989-b36e310b1480" />
 
 
 # using numeric test comparisons
@@ -664,7 +681,8 @@ fi
 $ chmod 755 iftest.sh
  
 $ ./iftest.sh 
-##OUTPUT
+## OUTPUT
+<img width="611" height="397" alt="image" src="https://github.com/user-attachments/assets/1c3b6fa1-1cc9-4725-8698-e279ec07284a" />
 
 # check if a file
 cat > ifnested.sh 
@@ -713,7 +731,8 @@ fi
 $ chmod 755 ifnested.sh
  
 $ ./ifnested.sh 
-##OUTPUT
+## OUTPUT
+<img width="602" height="497" alt="image" src="https://github.com/user-attachments/assets/5ae57bec-a0c2-4b23-a9f7-d1c001a6963c" />
 
 # looking for a possible value using elif
 cat elifcheck.sh 
@@ -742,6 +761,7 @@ $ chmod 755 elifcheck.sh
  
 $ ./elifcheck.sh 
 ## OUTPUT
+<img width="485" height="65" alt="image" src="https://github.com/user-attachments/assets/3ca17e9d-3c74-4e66-8d1d-9e477c927ac2" />
 
 
 # testing compound comparisons
@@ -758,6 +778,7 @@ fi
 $ chmod 755 ifcompound.sh
 $ ./ifcompound.sh 
 ## OUTPUT
+<img width="510" height="65" alt="image" src="https://github.com/user-attachments/assets/6d9161b8-226a-410c-abaa-356d32ea500e" />
 
 # using the case command
 cat >casecheck.sh 
@@ -777,7 +798,8 @@ esac
 $ chmod 755 casecheck.sh 
  
 $ ./casecheck.sh 
- 
+ <img width="503" height="72" alt="image" src="https://github.com/user-attachments/assets/4d436f3a-a832-443c-a08e-27a8903f8bb3" />
+
 cat > whiletest
 ```bash
 #!/bin/bash
@@ -793,7 +815,8 @@ $ chmod 755 whiletest.sh
  
 $ ./whiletest.sh
  
- 
+ <img width="494" height="232" alt="image" src="https://github.com/user-attachments/assets/ad107e64-6c96-42f4-9534-652a7a797818" />
+
 cat untiltest.sh 
 ```bash
 \#using the until command
@@ -806,7 +829,8 @@ done
 ``` 
 $ chmod 755 untiltest.sh
  
- 
+ <img width="516" height="133" alt="image" src="https://github.com/user-attachments/assets/cdef7dae-9933-4afb-894e-5d217925c724" />
+
  
 cat forin1.sh 
 ```bash
@@ -819,7 +843,8 @@ done
  ```
  
 $ chmod 755 forin1.sh
- 
+ <img width="510" height="179" alt="image" src="https://github.com/user-attachments/assets/167874b0-3e08-4815-a8ae-b810276effe6" />
+
  
 cat forin2.sh 
 ```bash
@@ -832,7 +857,8 @@ done
  ```
  
 $ chmod 755 forin2.sh
- 
+ <img width="490" height="121" alt="image" src="https://github.com/user-attachments/assets/1414a657-f933-4982-8273-a756a051c9e6" />
+
 cat forin2.sh 
 ```bash
 \#!/bin/bash
@@ -869,6 +895,8 @@ done
 $ chmod 755 forin1.sh
 
 ## OUTPUT
+<img width="531" height="161" alt="image" src="https://github.com/user-attachments/assets/b4f9d843-9585-4c37-9277-595f1d0b28cd" />
+
 cat forinfile.sh 
 ```bash
 #!/bin/bash
@@ -891,6 +919,7 @@ Khammam
 
 ## OUTPUT
 
+<img width="528" height="273" alt="image" src="https://github.com/user-attachments/assets/9e47666f-538a-42d5-876d-ce64c0816d7b" />
 
 cat forctype.sh 
 ```bash
@@ -904,6 +933,7 @@ done
 $ chmod 755 forctype.sh
 $ ./forctype.sh 
 ## OUTPUT
+<img width="491" height="141" alt="image" src="https://github.com/user-attachments/assets/2fe25060-7d9a-4b71-9a12-fe0e4b932e8f" />
 
 cat forctype1.sh 
 ```bash
@@ -917,6 +947,7 @@ done
 $ chmod 755 forctype.sh
 $ ./forctype1.sh 
 ## OUTPUT
+<img width="503" height="132" alt="image" src="https://github.com/user-attachments/assets/8e4812a1-6144-40d1-a941-27a244172f6e" />
 
 cat fornested1.sh 
 ```bash
@@ -935,6 +966,7 @@ $ chmod 755 fornested1.sh
  
 $ ./fornested1.sh 
  ## OUTPUT
+<img width="536" height="268" alt="image" src="https://github.com/user-attachments/assets/6f703a4f-d379-4fc8-b820-d98d804acfee" />
 
  
 cat forbreak.sh 
@@ -952,6 +984,7 @@ done
 echo "The for loop is completed“
 ```
 ## OUTPUT
+<img width="475" height="101" alt="image" src="https://github.com/user-attachments/assets/572159f4-1d2f-42fd-8d42-8e166aff14ab" />
 
 $ chmod 755 forbreak.sh
  
@@ -977,7 +1010,8 @@ $ chmod 755 forcontinue.sh
  
 $ ./forcontinue.sh 
 ## OUTPUT
- 
+ <img width="491" height="136" alt="image" src="https://github.com/user-attachments/assets/991d0df3-8783-4517-8f5c-78beb798517e" />
+
 cat exread.sh 
 ```bash
 #!/bin/bash
@@ -1025,11 +1059,13 @@ fi
 ```
 ## OUTPUT
  ./funcex.sh 
+<img width="475" height="55" alt="image" src="https://github.com/user-attachments/assets/7ab4c74e-0bdd-4a88-af13-113587646eff" />
 
  
  ./funcex.sh 1 2
 
- 
+ <img width="442" height="47" alt="image" src="https://github.com/user-attachments/assets/dbfad216-191d-4e52-af12-c488782bc429" />
+
 cat argshift.sh
 ```bash
 #!/bin/bash 
@@ -1042,7 +1078,8 @@ $ chmod 777 argshift.sh
 
 ## OUTPUT
 $ ./argshift.sh 1 2 3
- 
+ <img width="462" height="99" alt="image" src="https://github.com/user-attachments/assets/917e600c-c445-4523-b35e-8079bfac6750" />
+
  cat argshift1.sh
 ```bash
  #/bin/bash 
@@ -1059,7 +1096,8 @@ done
 $ chmod 777 argshift.sh
 ## OUTPUT
 $ ./argshift.sh 1 2 3
- 
+ <img width="507" height="100" alt="image" src="https://github.com/user-attachments/assets/b79668f3-33ac-425b-a225-fed9ef490093" />
+
 cat argshift.sh
 ```bash
 #!/bin/bash 
@@ -1072,7 +1110,8 @@ set +x
 ```
 ## OUTPUT
  ./argshift.sh 1 2 3
- 
+ <img width="509" height="311" alt="image" src="https://github.com/user-attachments/assets/0d794171-1fa8-4547-b323-26124e4159ca" />
+
  
 cat > nc.awk
 ```bash
@@ -1103,7 +1142,8 @@ ubcdfghj
 ```
 awk -f nc.awk data.dat
 ## OUTPUT 
- 
+ <img width="473" height="275" alt="image" src="https://github.com/user-attachments/assets/8f2de537-a2ba-415e-b5c8-3ecee1ef7a63" />
+
 cat > palindrome.sh
 ```bash
 #num=545
@@ -1130,6 +1170,7 @@ else
 fi
 ```
 ## OUTPUT 
+<img width="523" height="290" alt="image" src="https://github.com/user-attachments/assets/b69ea479-46c9-4c6a-b50d-6ce4f55bcaf2" />
 
 
 # RESULT:
